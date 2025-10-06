@@ -1,0 +1,39 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+Icon?
+
+# Node / JavaScript
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors / IDEs
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.iml
+.history/
+
+# Salesforce DX / SF CLI
+.sfdx/
+.sf/
+.localdevserver/
+.mdapioutput/
+.cache/
+.eslintcache
+coverage/
+.coverage/
+logs/
+test-results/
+
+# Environment / Secrets
+.env
+.env.*
+*.key
+*.cert
+
+# Misc
+*.log
